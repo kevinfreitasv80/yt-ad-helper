@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Ad Helper",
+  "version": "1.0.0",
+  "description": "Gerenciamento automático de anúncios e velocidade de reprodução.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["dist/main.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

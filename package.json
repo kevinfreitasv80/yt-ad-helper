@@ -1,0 +1,11 @@
+{
+  "name": "youtube-ad-helper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --outfile=dist/main.js --format=iife"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
